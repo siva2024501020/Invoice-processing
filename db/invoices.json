@@ -1,0 +1,13 @@
+[
+    {
+        "invoice_number": "BPXINV-00550",
+        "invoice_date": "23.05.2021",
+        "customer_address": "Roger Bigot, bonbono, 4 Rue des Cites, Aubervilliers, Seine-Saint-Denis, 93300",
+        "vendor_address": "5 Rue Bader, Narbonne, Aude, 11100",
+        "net_amount": 5964.5,
+        "grand_total": 6610.95,
+        "processed_file": "invoice-0-4.pdf",
+        "status": "sent_to_erp",
+        "edited_fields": []
+    }
+]

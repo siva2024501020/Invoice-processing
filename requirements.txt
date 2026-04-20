@@ -1,0 +1,13 @@
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+google-adk
+google-generativeai
+groq
+litellm
+streamlit
+pypdf2
+pdfplumber
+python-dotenv
+pandas
